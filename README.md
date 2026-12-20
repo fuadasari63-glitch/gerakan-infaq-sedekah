@@ -1,14 +1,3 @@
-# Gerakan Infaq & Sedekah
-
-Website publik statis untuk program infaq dan sedekah.
-
-## Isi
-- `index.html`: halaman publik
-- `style.css`: tampilan responsif
-- `app.js`: membaca data dari Supabase public views
-- `.github/workflows/pages.yml`: deploy otomatis ke GitHub Pages setiap push ke `main`
-
-## Aktifkan GitHub Pages
-Di repository GitHub buka **Settings → Pages**, lalu pada **Build and deployment** pilih **Source: GitHub Actions**.
-
-Catatan keamanan: aplikasi ini hanya menggunakan Supabase publishable key dan membaca view publik `zis_public_campaigns`, `zis_public_donors`, dan `zis_public_reports`. Jangan pernah menaruh service_role key atau password admin di file publik.
+# Gerakan Infaq & Sedekah — Navy Dashboard
+Unggah `index.html`, `style.css`, dan `app.js` ke root repository `gerakan-infaq-sedekah`, pilih overwrite/replace untuk file yang sudah ada. Desain memakai navy, sidebar, banner otomatis, audio surah Al-Mulk/Al-Waqi'ah/Ar-Rahman, ayat/hadits, program, laporan, dan donatur.
+Supabase menggunakan publishable key untuk membaca view publik saja. Jangan memasukkan service_role key atau password admin ke repositori publik.
