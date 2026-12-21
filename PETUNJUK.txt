@@ -1,0 +1,5 @@
+GERAKAN INFAK & SEDEKAH AL UMM — V3 PROFESIONAL
+
+Unggah index.html ke root repository GitHub Pages untuk mengganti versi sebelumnya.
+V3 mempertahankan fitur V2 dan memperbarui tampilan: tipografi elegan, palet navy-gold-cream, hero premium, kartu lebih rapi, formulir, tabel, dan layout responsif.
+Tetap gunakan publishable key saja; jangan pernah menaruh service_role/secret key di HTML.
