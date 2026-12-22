@@ -1,5 +1,13 @@
-GERAKAN INFAK & SEDEKAH AL UMM — V3 PROFESIONAL
+GERAKAN INFAK & SEDEKAH AL UMM — V4.2
 
-Unggah index.html ke root repository GitHub Pages untuk mengganti versi sebelumnya.
-V3 mempertahankan fitur V2 dan memperbarui tampilan: tipografi elegan, palet navy-gold-cream, hero premium, kartu lebih rapi, formulir, tabel, dan layout responsif.
-Tetap gunakan publishable key saja; jangan pernah menaruh service_role/secret key di HTML.
+Perubahan:
+- Bagian ayat dan hadits sekarang satu kolom / satu kartu lebar.
+- Ayat dan hadits berganti otomatis setiap 8 detik.
+- Tombol sebelumnya/berikutnya.
+- Titik navigasi untuk memilih materi.
+- Tombol jeda/lanjutkan pergantian otomatis.
+- Audio Al-Mulk, Al-Waqi'ah, Ar-Rahman tetap tersedia.
+- Tema coklat premium tetap dipertahankan.
+
+Instalasi:
+Ekstrak ZIP, ganti index.html di root GitHub Pages, commit perubahan, lalu refresh website.
